@@ -4,7 +4,7 @@ Bien le bonjour à vous ! Nous sommes de retour pour un nouveau TP et donc un no
 
 Dans ce compte rendu, vous trouverez : 
 - Du code ainsi que ces explications détaillées
-- De magnifiques captures d'écrn pour illustrer notre avancée au cours du TP
+- De magnifiques captures d'écran pour illustrer notre avancée au cours du TP
 - Certainement quelques erreurs car n'oublions pas nous sommes le TP des surdoués en informatique : Justine et Amélie !
 
 | Table des matières  |
@@ -45,13 +45,20 @@ Il falait pouvoir exit enseash avec la commande ctrlD et exit. Pour cela nous av
 
 <u>Pour la question 2 :</u>
 
-Il nous était demandé de réexecuter la ligne write(prompt) si on appuyais sur espace ("\n" dans le code). 
+Il nous était demandé de réexecuter la ligne write(prompt) si on appuyait sur espace ("\n" dans le code). 
 
-Puis il fallait pouvoir executer un programme puis revenir sur le programme enseash. Pour cela on prends le progrogramme fortune. De même que pour la question 3, on compare n'importe quelle chaine de caractère à  la chaine "fortune" et si il y a un match, alors il y a execution du programme fortune. avec la commande execlp(). Cepedant cette commande lance l'execution du programme sans revenir automatiquement à enseash à la fin. 
+Puis il fallait pouvoir executer un programme puis revenir sur le programme enseash. Pour cela on prend le progrogramme fortune. De même que pour la question 3, on compare n'importe quelle chaine de caractère à  la chaine "fortune" et si il y a un match, alors il y a execution du programme fortune. Avec la commande execlp(). Cepedant cette commande lance l'execution du programme sans revenir automatiquement à enseash à la fin. 
 
 Grâce à un fork(), après l'execution de fortune (enfant de enseash qui meurt après son execution (c'est bien glauque tout ça...)), on retourne auprès de enseash (parent de fortune) avec un write(STDOUT_FILENO, buffer, strlen(buffer)); dans le else. 
 
 ## Question 4  
+
+Nous avons pu correctement affiché que le programme s'est bien fini (lorsqu'il est fini) et qu'il a été kill (lorsqu'il est kill).
+
+
+
+Nous avons demandé à l'IA de nous aider à comprendre le waitip et à l'integrer correctement dans notre code. Elle nous également permit de comprendre le WIFEXIT, nous avons cependant repris le code depuis les slides de cours.
+
 
 
 
